@@ -1,0 +1,7 @@
+2025-09-09 20:45:12,102 - INFO - 🚀 Bot started successfully
+2025-09-09 20:45:13,567 - INFO - Connected to Binance Testnet API
+2025-09-09 20:45:14,220 - INFO - Placed Market Order: BTCUSDT - Qty: 0.01
+2025-09-09 20:45:15,005 - INFO - Order executed at price 56423.50
+2025-09-09 20:45:20,876 - WARNING - Balance low: 15.3 USDT remaining
+2025-09-09 20:45:25,900 - ERROR - API Error: Signature for this request is not valid
+2025-09-09 20:45:30,111 - INFO - Bot stopped gracefully
